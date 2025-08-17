@@ -62,7 +62,7 @@ Unit tests are provided for the `ChessGame` class to ensure that the game initia
 
 ```
 mvn test
-```
+````````
 
 ## Contributing
 
